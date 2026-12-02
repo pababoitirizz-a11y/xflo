@@ -10,7 +10,7 @@ jobs:
       - name: Unzip project
         run: |
           mkdir proj
-          unzip -q -o X-FLOAT.zip -d proj
+          unzip -q -o X-FLOATV2.zip -d proj
           D=$(dirname "$(find proj -name settings.gradle.kts | head -1)")
           echo "DIR=$D" >> $GITHUB_ENV
       - uses: actions/setup-java@v4
